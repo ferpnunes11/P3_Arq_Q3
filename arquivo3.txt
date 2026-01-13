@@ -1,0 +1,13 @@
+A - Primeira linha
+B - Segunda linha
+C - Terceira linha
+D - Quarta linha
+E - Quinta linha
+F - Sexta linha
+G - Sétima linha
+H - Oitava linha
+I - Nona linha
+J - Décima linha
+K - Décima primeira linha
+L - Décima segunda linha
+M - Décima terceira linha
